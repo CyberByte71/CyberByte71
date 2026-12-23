@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi everyone, I'm CyberByte71
 
-<!--
-**CyberByte71/CyberByte71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect · Rust & WebAssembly
 
-Here are some ideas to get you started:
+### On my radar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- automation
+- side projects
+- clean code
+
+### Away from the keyboard
+
+- Never far from game dev
+- Always up for a good book recommendation
+
+### Fun fact
+
+- ⚡ My editor config is older than some of my repos.
+
+### Toolbox
+
+- Swift & iOS
+- Python & pandas
+- Python & PyTorch
+- Rust
+- Julia
+
+_Happy coding!_
